@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-03T22:24:40Z",
- "asof": "2026-12-03",
- "tickers": 2282,
- "rows": 1222815,
- "universe": 2282,
+ "updated_at": "2026-12-04T22:23:33Z",
+ "asof": "2026-12-04",
+ "tickers": 2284,
+ "rows": 1222757,
+ "universe": 2284,
  "min_cap": 2000000000.0,
- "start": "2024-09-24",
+ "start": "2024-09-25",
  "failed": 0,
  "kept_from_previous": 0,
- "newer_from_previous": 0,
+ "newer_from_previous": 1,
  "failed_tickers": []
 }
